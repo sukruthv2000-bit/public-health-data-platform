@@ -1,0 +1,8 @@
+duckdb>=0.10.0
+great-expectations>=0.18.0,<1.0.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+pyspark>=3.5.0
+python-dotenv>=1.0.0
+streamlit>=1.30.0
+pytest>=8.0.0
